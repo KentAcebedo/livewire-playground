@@ -5,3 +5,11 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/counter', function () {
+    return view('counter');
+});
+
+Route::get('/todo-list', function () {
+    return view('todo-list');
+});
